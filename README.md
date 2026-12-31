@@ -2,6 +2,12 @@
 
 [Otwórz Mardukat](https://datadawid-design.github.io/mardukat-app/) lub przeczytaj [instrukcję wdrożenia bez konta Perplexity](INSTRUKCJA.md). To publiczna dystrybucja lokalnego programu ewidencyjnego. Nie ma sklepu, rozliczeń płatności, formularza dla klientów ani wspólnego serwera danych.
 
+## Kalendarz wynajmu
+
+[Otwórz kalendarz](https://datadawid-design.github.io/mardukat-app/#rents). Bursztynowy oznacza rezerwację, niebieski wydanie, zielony zwrot, a różowy anulowanie. Kolor pokazuje bieżący status umowy od planowanego wydania do dnia zwrotu włącznie. Przy kilku statusach zobaczysz kilka pasków. Liczba w komórce obejmuje wszystkie pasujące wpisy, także anulowane. Nie jest to liczba zajętych aut.
+
+Wybierz status w legendzie lub pojazd nad kalendarzem. Liczniki w legendzie pokazują umowy w miesiącu, a nie liczbę dób. Wybierz dzień, żeby przejrzeć plan i utworzyć umowę z podpowiedzianym terminem. Godziny w planie są godzinami umownymi. Alert o kolizji uwzględnia także umowy ukryte przez filtry. Bez zaznaczonego dnia lista i CSV obejmują wszystkie daty.
+
 ## Monitor rynku
 
 - [Okazje](https://datadawid-design.github.io/mardukat-app/#okazje): wyszukiwarka, filtry, karty porównawcze i CSV. Nazwa serwisu prowadzi do konkretnej oferty lub do listy wyników, zgodnie z podpisem. Rozwiń medianę, żeby zobaczyć pozostałe ceny. Gwiazdki są lokalne i nie należą do kopii ewidencji.

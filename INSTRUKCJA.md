@@ -21,6 +21,10 @@ Wystarczy przekazać ten adres osobie, która będzie prowadzić ewidencję. Nie
 
 ## Części, wynajem i decyzje
 
+[Kalendarz wynajmu](https://datadawid-design.github.io/mardukat-app/#rents) pokazuje aktualny status umowy od dnia wydania do dnia zwrotu włącznie. Bursztynowy oznacza rezerwację, niebieski wydanie, zielony zwrot, a różowy anulowanie. Paski w jednym dniu pokazują różne statusy. Liczba pod datą lub obok niej oznacza liczbę wpisów, nie zajętych aut. Anulowane umowy nie blokują terminu.
+
+Wybierz pojazd, kliknij status w legendzie lub przejdź do daty. Powtórne kliknięcie statusu wyłącza filtr. Liczby w legendzie dotyczą umów w miesiącu. Po wybraniu dnia zobaczysz planowane godziny, a formularz nowego wynajmu podpowie daty i wybrany pojazd. Przy kolizji sprawdź inne godziny lub zmień pojazd. Bez zaznaczonego dnia lista i CSV obejmują wszystkie daty.
+
 - **Części:** wprowadź ilość, jednostkowy koszt i cenę sprzedaży jednej sztuki, kod SKU, OEM oraz zgodność z samochodem. Przy sprzedaży części partii podaj sprzedaną ilość. Pozostałe sztuki pozostaną w magazynie.
 - **Wynajem:** utwórz rezerwację, wybierz pojazd i terminy, wpisz numer umowy, stawkę, kaucję, rabat i wpłaty. Przy wydaniu wybierz **Wydany**, a przy odbiorze **Zwrócony**. Zapisz stan licznika, paliwa, wyposażenia i szkód, dołącz zdjęcia oraz potwierdź kontrolę. Drukuj protokół z zapisanej karty. Aplikacja blokuje nakładające się rezerwacje.
 - **Rozliczenie:** koszt najmu wynika z rozpoczętych dób planu, dopłat i rabatów. Kaucja nie jest przychodem. Faktyczna godzina odbioru nie zmienia automatycznie ustalonej należności. Jeżeli uzgodniono dopłatę, wpisz ją oddzielnie.
