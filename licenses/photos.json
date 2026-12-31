@@ -1,0 +1,245 @@
+[
+  {
+    "id": 1,
+    "brand": "Fiat",
+    "model": "Ducato",
+    "type": "Dostawczy",
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "url": "https://commons.wikimedia.org/wiki/File:Fiat_Ducato_Kastenwagen_L2_%28III%2C_Facelift%29_%E2%80%93_f_16082025.jpg"
+  },
+  {
+    "id": 2,
+    "brand": "Citroën",
+    "model": "Jumper",
+    "type": "Dostawczy",
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_Jumper_%282014%29_IMG_0456.jpg"
+  },
+  {
+    "id": 3,
+    "brand": "Peugeot",
+    "model": "Boxer",
+    "type": "Dostawczy",
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2017_Peugeot_Boxer_330_PRO_L1H1_BlueHDi_2.0.jpg"
+  },
+  {
+    "id": 4,
+    "brand": "Ram",
+    "model": "ProMaster",
+    "type": "Dostawczy",
+    "author": "Bull-Doser",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Ram_ProMaster_%2719_Enterprise_Rent-A-Car.jpg"
+  },
+  {
+    "id": 6,
+    "brand": "Fiat",
+    "model": "e-Ducato",
+    "type": "Dostawczy",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Fiat_e-Ducato_1X7A0350.jpg"
+  },
+  {
+    "id": 8,
+    "brand": "Ford",
+    "model": "Transit",
+    "type": "Dostawczy",
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2020_Ford_Transit_350_Leader_EcoBlue_2.0_facelift_Front.jpg"
+  },
+  {
+    "id": 9,
+    "brand": "Ford",
+    "model": "Tourneo Custom Nugget",
+    "type": "Kamper",
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ford_Tourneo_Custom_Nugget_%282023%29_IAA_2023_1X7A0569.jpg"
+  },
+  {
+    "id": 10,
+    "brand": "Ford",
+    "model": "Transit Custom",
+    "type": "Dostawczy",
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2018_Ford_Transit_Custom_280_Limited_facelift_2.0_Front.jpg"
+  },
+  {
+    "id": 11,
+    "brand": "Ford",
+    "model": "Tourneo Custom",
+    "type": "Osobowy",
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ford_Tourneo_Custom_%282023%29_Autofr%C3%BChling_Ulm_IMG_9360.jpg"
+  },
+  {
+    "id": 12,
+    "brand": "Ford",
+    "model": "E-Transit Custom",
+    "type": "Dostawczy",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ford_E-Transit_Custom_%282023%29_DSC_9252.jpg"
+  },
+  {
+    "id": 13,
+    "brand": "Iveco",
+    "model": "Daily",
+    "type": "Dostawczy",
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2020_Iveco_Daily_Hi-Matic_2.3_Rear.jpg"
+  },
+  {
+    "id": 15,
+    "brand": "Mercedes-Benz",
+    "model": "Sprinter",
+    "type": "Dostawczy",
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2018_Mercedes-Benz_Sprinter_314_CDi_2.1_Front.jpg"
+  },
+  {
+    "id": 16,
+    "brand": "Mercedes-Benz",
+    "model": "eSprinter",
+    "type": "Dostawczy",
+    "author": "Spielvogel",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Electric_Sprinter_2018.jpg"
+  },
+  {
+    "id": 17,
+    "brand": "Mercedes-Benz",
+    "model": "V 250 d",
+    "type": "Osobowy",
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_V_250_d_Exclusive_AMG_Line_Lang_%28V_447%29_%E2%80%93_Frontansicht%2C_29._Juni_2016%2C_D%C3%BCsseldorf.jpg"
+  },
+  {
+    "id": 19,
+    "brand": "Mercedes-Benz",
+    "model": "Vito",
+    "type": "Dostawczy",
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2024_Mercedes-Benz_Vito_114_CDI_Lang_in_Arctic_White%2C_front_right.jpg"
+  },
+  {
+    "id": 20,
+    "brand": "Mercedes-Benz",
+    "model": "eVito",
+    "type": "Dostawczy",
+    "author": "Calreyn88",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2021_Mercedes_Benz_E_Vito_Progressive.jpg"
+  },
+  {
+    "id": 21,
+    "brand": "Renault",
+    "model": "Master",
+    "type": "Dostawczy",
+    "author": "Cutlass",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:2025_Renault_Master_in_Urban_Grey%2C_front_right%2C_06-12-2025.jpg"
+  },
+  {
+    "id": 22,
+    "brand": "Opel",
+    "model": "Movano",
+    "type": "Dostawczy",
+    "author": "M 93",
+    "license": "Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Opel_Movano_B_front_20100705.jpg"
+  },
+  {
+    "id": 24,
+    "brand": "Volkswagen",
+    "model": "California",
+    "type": "Kamper",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Volkswagen_California_%28T6.1%29_IMG_2650.jpg"
+  },
+  {
+    "id": 26,
+    "brand": "Volkswagen",
+    "model": "California Ocean",
+    "type": "Kamper",
+    "author": "Southampton Campers",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:VW_California_Ocean_T6.1.jpg"
+  },
+  {
+    "id": 27,
+    "brand": "Volkswagen",
+    "model": "Grand California 600",
+    "type": "Kamper",
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "url": "https://commons.wikimedia.org/wiki/File:VW_Grand_California_600_2.0_TDI_%E2%80%93_f_03072021.jpg"
+  },
+  {
+    "id": 28,
+    "brand": "Volkswagen",
+    "model": "Caddy California",
+    "type": "Kamper",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Caddy_V_Maxi_California_1X7A0245.jpg"
+  },
+  {
+    "id": 29,
+    "brand": "Volkswagen",
+    "model": "California Beach",
+    "type": "Kamper",
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "url": "https://commons.wikimedia.org/wiki/File:VW_California_Beach_Tour_%28T7%29_%E2%80%93_f_01012025.jpg"
+  },
+  {
+    "id": 30,
+    "brand": "Volkswagen",
+    "model": "Westfalia",
+    "type": "Kamper",
+    "author": "LikeDrinkingAcid",
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:1978_Volkswagen_Westfalia_Berlin_camper.jpg"
+  },
+  {
+    "id": 31,
+    "brand": "Volkswagen",
+    "model": "Crafter",
+    "type": "Dostawczy",
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2017_Volkswagen_Crafter_CR35_Trendline_TD_2.0_Front.jpg"
+  },
+  {
+    "id": 32,
+    "brand": "Volkswagen",
+    "model": "Grand California 680",
+    "type": "Kamper",
+    "author": "Matti Blume",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:VW_Grand_California_680%2C_Berlin_%28IMG_20220430_202611_1%29.jpg"
+  },
+  {
+    "id": 34,
+    "brand": "Volkswagen",
+    "model": "Transporter",
+    "type": "Dostawczy",
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Transporter_6.1_Highline_Kombi_TDi_2.0.jpg"
+  }
+]

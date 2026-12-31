@@ -1,0 +1,25 @@
+# Mardukat
+
+[Otwórz Mardukat](https://datadawid-design.github.io/mardukat-app/). To publiczna dystrybucja lokalnego programu ewidencyjnego. Nie ma sklepu, rozliczeń płatności, formularza dla klientów ani wspólnego serwera danych. Wpisy w demonstracji są fikcyjne.
+
+## Pierwsze użycie
+
+1. Otwórz aplikację w aktualnej przeglądarce w zwykłym profilu. Wybierz **Demo → Przejdź do moich danych**. Dane demonstracyjne i własne są oddzielone.
+2. Wyszukaj model lub dodaj dowolny pojazd. Pozycje w katalogu zawierają fotografie referencyjne, nie zdjęcia konkretnego egzemplarza. Własne zdjęcia zastępują miniaturę. Dodawaj koszty w PLN brutto. Marża handlowa to wynik przed podatkami podzielony przez przychód.
+3. Aby rozpoznać sprzedaż, ustaw status „Sprzedany”, cenę i datę. W magazynie przy sprzedaży części zapasu pozostałe sztuki zostają w osobnej pozycji.
+4. Dla wynajmu wybierz auto i termin. Przy zmianie statusu na „Wydany” lub „Zwrócony” wypełnij odpowiedni protokół. Cena opiera się na rozpoczętych dobach planu w czasie lokalnym, bez kaucji. Zmiana faktycznych godzin nie zmienia automatycznie uzgodnionej ceny.
+5. Wybierz **Dane i kopie → Pobierz kopię JSON** po każdej sesji. Przeniesienie na nowy komputer: wczytaj plik do własnej ewidencji. Import zastępuje, nie scala. Eksport CSV nie zawiera zdjęć i nie zastępuje kopii.
+
+## Prywatność
+
+GitHub dostarcza pliki aplikacji. Wpisy i zdjęcia użytkownika nie trafiają do repozytorium. Program korzysta z lokalnych plików przeglądarki w obrębie domeny, nie z konta w chmurze. Jeśli pojawi się komunikat „Tryb sesji”, przed zamknięciem pobierz kopię. Usunięcie danych witryny, wymiana urządzenia lub profil prywatny mogą spowodować utratę lokalnego zapisu. Chroń urządzenie, profil i niezaszyfrowane kopie, używaj identyfikatorów umów zamiast danych klientów. Nie wysyłaj kopii do publicznych zgłoszeń. Pierwsze otwarcie wymaga internetu. Gotowość offline sprawdzisz w ustawieniach.
+
+## Zakres obliczeń
+
+Estymator k-NN wymaga 3 do 5 zbliżonych, sprzedanych egzemplarzy tej samej marki, modelu i typu. Podobieństwo uwzględnia rok i przebieg. Estymator nie korzysta z ogłoszeń, nie odróżnia wszystkich wersji i nie zastępuje wyceny.
+
+Kalkulator pomocniczy dla krajowej sprzedaży używanego auta, nie porada księgowa. Sprawdź dokumenty i przepisy w dniu sprzedaży: [stawki VAT](https://podatki.gov.pl/podatki-firmowe/vat/stawki-i-limity), [warunki art. 120](https://eureka.mf.gov.pl/informacje/podglad/671705), [wydatki dodatkowe](https://eureka.mf.gov.pl/informacje/podglad/481681), [PCC, materiał archiwalny MF](https://podatki-arch.mf.gov.pl/pcc-sd/rozliczenie-podatku-pcc-od-kupna-samochodu/). Interpretacje indywidualne dotyczą opisanych stanów faktycznych.
+
+## Prawa do materiałów
+
+[Autorzy i oryginały fotografii](licenses/photos.json) z Wikimedia Commons. Zmniejszono rozdzielczość i przekonwertowano do WebP, miniatury mogą być kadrowane. Każde zdjęcie zachowuje wskazaną licencję: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [CC BY-SA 3.0 DE](https://creativecommons.org/licenses/by-sa/3.0/de/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [CC0](https://creativecommons.org/publicdomain/zero/1.0/) lub warunki strony oryginału. Tło i tekstura powstały z pomocą AI. Licencje bibliotek i fontów znajdują się w katalogu licenses.
