@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "stamp": "2026-12-31T13:23:23.568Z",
+  "stamp": "2026-12-31T13:49:51.574Z",
   "sources": [
     {
       "name": "OTOMOTO",
@@ -5140,8 +5140,8 @@
       "name": "WypozyczalniaKampery.pl",
       "country": "PL",
       "title": "Minimum dni według sezonu",
-      "fact": "W sezonie wysokim minimum wynosi 7 dni po 700 zł brutto, a w niskim 5 dni po 490 zł. Opłata serwisowa to 330 zł, kaucja 5000 zł.",
-      "test": "Pokaż klientowi całkowity koszt tygodnia w szczycie: 5230 zł, a kaucję osobno. Mierz liczbę pytań o dopłaty.",
+      "fact": "W sezonie wysokim minimum wynosi 7 dni po 700 zł brutto, a w niskim 5 dni po 490 zł. Opłata serwisowa to 350 zł, kaucja 5000 zł.",
+      "test": "Pokaż klientowi całkowity koszt tygodnia w szczycie: 5250 zł, a kaucję osobno. Mierz liczbę pytań o dopłaty.",
       "url": "https://www.wypozyczalniakampery.pl/cennik-wynajmu-kampera-warszawa",
       "segment": "Wynajem kamperów",
       "date": "2026-12-31"
@@ -5227,5 +5227,138 @@
       "date": "2026-12-31"
     }
   ],
-  "prior": null
+  "prior": null,
+  "social": {
+    "checked": "2026-12-31T13:46:55.236Z",
+    "channels": [
+      {
+        "src": "Facebook",
+        "readOnly": true,
+        "status": "Odczyt z indeksu. Bez potwierdzenia na żywo."
+      },
+      {
+        "src": "Instagram",
+        "readOnly": true,
+        "status": "Odczyt z indeksu. Bez potwierdzenia na żywo."
+      }
+    ],
+    "posts": [
+      {
+        "url": "https://www.facebook.com/groups/612063158895854/posts/29082759564732833/",
+        "src": "Facebook",
+        "model": "Renegade Verona 40VRB",
+        "price": 223488,
+        "currency": "USD",
+        "place": "Phoenix, USA",
+        "published": "2026-12-29",
+        "description": "2022 · 35 019 mil"
+      },
+      {
+        "url": "https://www.facebook.com/groups/1664412893796603/posts/4560850597486137/",
+        "src": "Facebook",
+        "model": "Winnebago Adventurer 34V-P",
+        "price": 25000,
+        "currency": "USD",
+        "place": "USA",
+        "published": "2026-12-23",
+        "description": "1999 · 59 459 mil"
+      },
+      {
+        "url": "https://www.facebook.com/rvsupercentreuk/videos/roller-team-707-2024-price-53995-the-ultimate-family-motorhome-with-6-berths-5-b/1203751678754894/",
+        "src": "Facebook",
+        "model": "Roller Team 707",
+        "price": 53995,
+        "currency": "GBP",
+        "place": "Wielka Brytania",
+        "published": "2026-12-02",
+        "description": "2024 · 6 miejsc do spania"
+      },
+      {
+        "url": "https://www.instagram.com/p/Db7bMQDlenh/",
+        "src": "Instagram",
+        "model": "Ford Transit L4H3",
+        "price": 39980,
+        "currency": "EUR",
+        "place": "Geesthacht, Niemcy",
+        "published": null,
+        "description": "2020 · 130 000 km · 4 miejsca do spania"
+      },
+      {
+        "url": "https://www.instagram.com/p/DbdVetZCpOD/",
+        "src": "Instagram",
+        "model": "Volkswagen T4 Transporter",
+        "price": 10900,
+        "currency": "EUR",
+        "place": "Hamburg, Niemcy",
+        "published": null,
+        "description": "1996 · 215 000 km · diesel"
+      },
+      {
+        "url": "https://www.instagram.com/reel/DgNe_PtAY_B/",
+        "src": "Instagram",
+        "model": "Etrusco CV 540 DB",
+        "price": 54900,
+        "currency": "EUR",
+        "place": "Suncoast Wohnmobile",
+        "published": null,
+        "description": "27 000 km · dach podnoszony",
+        "partial": "26 listopada"
+      },
+      {
+        "url": "https://www.instagram.com/p/DfaP6PXhtHM/",
+        "src": "Instagram",
+        "model": "Malibu I 430 KB LE Comfort",
+        "price": 95990,
+        "currency": "EUR",
+        "place": "Reisemobile Thorwesten",
+        "published": null,
+        "description": "180 KM · Fiat Ducato",
+        "partial": "6 listopada"
+      }
+    ]
+  },
+  "tariffs": [
+    {
+      "name": "D-Kamp",
+      "url": "https://www.dkamp.pl/",
+      "rates": [
+        500,
+        600,
+        700
+      ],
+      "fee": 300,
+      "freeAfter": 10,
+      "deposit": null,
+      "min": [
+        null,
+        null,
+        null
+      ],
+      "fromLow": true,
+      "verified": "2026-12-31"
+    },
+    {
+      "name": "Van Monster",
+      "url": "https://www.vanmonster.com/en-gb/van-monster-difference",
+      "rates": null,
+      "verified": "2026-12-31"
+    },
+    {
+      "name": "WypozyczalniaKampery.pl",
+      "url": "https://www.wypozyczalniakampery.pl/cennik-wynajmu-kampera-warszawa",
+      "rates": [
+        490,
+        570,
+        700
+      ],
+      "fee": 350,
+      "deposit": 5000,
+      "min": [
+        5,
+        5,
+        7
+      ],
+      "verified": "2026-12-31"
+    }
+  ]
 }

@@ -12,10 +12,31 @@ Wybierz status w legendzie lub pojazd nad kalendarzem. Liczniki w legendzie poka
 
 ## Monitor rynku
 
+### Szybki wybór i porównania
+
+- [Ciężarówki poniżej mediany](https://datadawid-design.github.io/mardukat-app/#okazje): kliknij szybki filtr, aby wyświetlić wszystkie tańsze pojazdy, również odchylenia co najmniej 40%. W dodatkowych filtrach możesz te ostatnie ukryć, określić minimalną różnicę procentową i liczbę porównań, ograniczyć rocznik, przebieg, VAT i rodzaj linku. Kwota różnicy to mediana minus cena, nie przewidywany zysk.
+- W sekcji „Kampery z Facebooka i Instagrama” wybierz platformę oraz okres 7 lub 30 dni. Wpisy z niepełną datą trafiają wyłącznie do archiwum. Data indeksowania nie jest datą publikacji. Podgląd obejmuje dostępne publicznie wyniki, nie całe platformy.
+- [Koszt wynajmu](https://datadawid-design.github.io/mardukat-app/#konkurencja): porównaj kalkulację za 1 do 90 dni w jednym sezonie, koszt za dobę, jednorazowe dopłaty, kaucję oraz własną wycenę. Dla Van Monster nie ma potwierdzonej stawki, więc porównanie liczbowe obejmuje D-Kamp i WypozyczalniaKampery.pl. Otwórz nazwę firmy, by sprawdzić warunki. Przed podpisaniem umowy potwierdź stawkę i dostępność.
+
 - [Okazje](https://datadawid-design.github.io/mardukat-app/#okazje): wyszukiwarka, filtry, karty porównawcze i CSV. Nazwa serwisu prowadzi do konkretnej oferty lub do listy wyników, zgodnie z podpisem. Rozwiń medianę, żeby zobaczyć pozostałe ceny. Gwiazdki są lokalne i nie należą do kopii ewidencji.
 - [Konkurencja](https://datadawid-design.github.io/mardukat-app/#konkurencja): warunki z ofert firm w Polsce i za granicą. Osobno przedstawiono propozycje testów, a nie udowodnioną skuteczność tych działań.
 - Zestaw publicznych danych rynkowych jest aktualizowany przez zadanie w Perplexity co dwa dni. Samo przeglądanie na GitHub Pages nie wymaga konta Perplexity. Przycisk „Pobierz dane” odczytuje ostatni dostępny zestaw, nie uruchamia nowej analizy. Przy braku sieci sprawdź datę kopii.
 - Próg 10% jest filtrem roboczym, nie wyceną rzeczoznawcy. Nie zakładaj, że wszystkie ogłoszenia są nadal aktualne lub że tańszy samochód jest w takim samym stanie. Nie uwzględniamy kosztów importu i napraw. Katalog 30 kanałów nie jest audytowanym rankingiem zasięgu. Stan odczytu każdego źródła można sprawdzić w panelu.
+
+## 20 dodatkowych usprawnień
+
+| Nr | Okazje i analiza cen | Nr | Wpisy społecznościowe i koszt najmu |
+|---|---|---|---|
+| 1 | Osobny skrót do kamperów poniżej mediany | 11 | Wybór Facebooka lub Instagrama |
+| 2 | Różnica kwotowa względem mediany w walucie ogłoszenia, również w CSV | 12 | Okna 7 i 30 dni liczone od publikacji, nie indeksacji |
+| 3 | Minimalna różnica procentowa | 13 | Archiwum z wyraźnym oznaczeniem niepełnych dat |
+| 4 | Minimalna wielkość próby porównawczej | 14 | Oddzielny eksport CSV przefiltrowanych wpisów |
+| 5 | Minimalny rocznik | 15 | Kalkulator dla 1–90 dni i skróty 7, 10, 11, 14 |
+| 6 | Maksymalny przebieg z pominięciem braków | 16 | Wybór sezonu i kontrola minimalnego okresu najmu |
+| 7 | Filtry netto, brutto i niepodanego VAT | 17 | Koszt jednej doby po doliczeniu opłaty serwisowej |
+| 8 | Ukrywanie podejrzanie dużych odchyleń od mediany | 18 | Kaucja i łączny wydatek oddzielone od kosztu usługi |
+| 9 | Bezpośrednie odnośniki łączone z pozostałymi filtrami | 19 | Porównanie własnej stawki i opłat z D-Kamp |
+| 10 | Sortowanie według różnicy procentowej lub liczby porównań | 20 | Eksport kalkulacji CSV z datami i źródłami |
 
 ## Pierwsze użycie
 
