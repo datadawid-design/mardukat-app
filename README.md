@@ -2,6 +2,13 @@
 
 [Otwórz Mardukat](https://datadawid-design.github.io/mardukat-app/) lub przeczytaj [instrukcję wdrożenia bez konta Perplexity](INSTRUKCJA.md). To publiczna dystrybucja lokalnego programu ewidencyjnego. Nie ma sklepu, rozliczeń płatności, formularza dla klientów ani wspólnego serwera danych.
 
+## Monitor rynku
+
+- [Okazje](https://datadawid-design.github.io/mardukat-app/#okazje): wyszukiwarka, filtry, karty porównawcze i CSV. Nazwa serwisu prowadzi do konkretnej oferty lub do listy wyników, zgodnie z podpisem. Rozwiń medianę, żeby zobaczyć pozostałe ceny. Gwiazdki są lokalne i nie należą do kopii ewidencji.
+- [Konkurencja](https://datadawid-design.github.io/mardukat-app/#konkurencja): warunki z ofert firm w Polsce i za granicą. Osobno przedstawiono propozycje testów, a nie udowodnioną skuteczność tych działań.
+- Zestaw publicznych danych rynkowych jest aktualizowany przez zadanie w Perplexity co dwa dni. Samo przeglądanie na GitHub Pages nie wymaga konta Perplexity. Przycisk „Pobierz dane” odczytuje ostatni dostępny zestaw, nie uruchamia nowej analizy. Przy braku sieci sprawdź datę kopii.
+- Próg 10% jest filtrem roboczym, nie wyceną rzeczoznawcy. Nie zakładaj, że wszystkie ogłoszenia są nadal aktualne lub że tańszy samochód jest w takim samym stanie. Nie uwzględniamy kosztów importu i napraw. Katalog 30 kanałów nie jest audytowanym rankingiem zasięgu. Stan odczytu każdego źródła można sprawdzić w panelu.
+
 ## Pierwsze użycie
 
 1. Otwórz aplikację w aktualnej przeglądarce w zwykłym profilu. Na nowym urządzeniu zaczynasz od pustej ewidencji. Aktualizacja zachowuje istniejące własne dane. W formularzu pojazdu znajdziesz numer rejestracyjny, datę ostatniego przeglądu i termin następnego.
