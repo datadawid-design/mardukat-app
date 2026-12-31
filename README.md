@@ -4,6 +4,8 @@
 
 ## Kalendarz wynajmu
 
+Filtr pojazdu jest zapamiętywany w tej przeglądarce także po odświeżeniu. Aby wyłączyć zapamiętany filtr, wybierz „Wszystkie pojazdy” albo „Wyczyść filtry” w zakładce Wynajem. Wybór nie jest częścią kopii JSON. W trybie sesji bez trwałego zapisu działa tylko do zamknięcia lub odświeżenia strony.
+
 [Otwórz kalendarz](https://datadawid-design.github.io/mardukat-app/#rents). Bursztynowy oznacza rezerwację, niebieski wydanie, zielony zwrot, a różowy anulowanie. Kolor pokazuje bieżący status umowy od planowanego wydania do dnia zwrotu włącznie. Przy kilku statusach zobaczysz kilka pasków. Liczba w komórce obejmuje wszystkie pasujące wpisy, także anulowane. Nie jest to liczba zajętych aut.
 
 Wybierz status w legendzie lub pojazd nad kalendarzem. Liczniki w legendzie pokazują umowy w miesiącu, a nie liczbę dób. Wybierz dzień, żeby przejrzeć plan i utworzyć umowę z podpowiedzianym terminem. Godziny w planie są godzinami umownymi. Alert o kolizji uwzględnia także umowy ukryte przez filtry. Bez zaznaczonego dnia lista i CSV obejmują wszystkie daty.
